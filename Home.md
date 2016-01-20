@@ -5,3 +5,5 @@
     git pull --rebase
     git stash apply
     git push # Upload your changes to github.
+
+URI: mongodb://<dbuser>:<dbpassword>@ds047065.mongolab.com:47065/cen3031-ianvirada
